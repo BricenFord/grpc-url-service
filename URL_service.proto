@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package urlservice;
+
+// ----- Request: client sends a URL -----
+message UrlRequest {
+  string url = 1;   // URL the client is submitting
+}
+
+// ----- Response: server indicates what happened -----
+message UrlResponse {
+  string status = 1;   // "received", "denied", or "error"
+  string detail = 2;   // optional human-readable explanation
+}
+
+// ----- Service: handles URL submissions -----
+service UrlCheckService {
+  rpc SubmitUrl(UrlRequest) returns (UrlResponse);
+}

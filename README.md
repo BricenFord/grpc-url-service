@@ -38,8 +38,8 @@ pip install grpcio grpcio-tools
 ```
 
 These provide:
-- `grpcio` — the gRPC runtime for Python
-- `grpcio-tools` — needed for generating Python code from `.proto`
+- `grpcio` — the gRPC runtime for Python  
+- `grpcio-tools` — needed for generating Python code from `.proto`  
 
 ---
 
@@ -82,8 +82,8 @@ python3 server.py
 ```
 
 Stop the server with:
-- `Ctrl + C` if running in the foreground
-- `kill <pid>` if running in the background
+- `Ctrl + C` if running in the foreground  
+- `kill <pid>` if running in the background  
 
 ---
 
@@ -174,11 +174,11 @@ status: error
 # How It Works
 
 ### Server:
-- Accepts a URL from the client
-- Validates it (must begin with `https://`)
-- Returns `received`, `denied`, or `error`
+- Accepts a URL from the client  
+- Validates it (must begin with `https://`)  
+- Returns `received`, `denied`, or `error`  
 
 ### Client:
-- Loads destination server/port from config
-- Sends a `UrlRequest` over gRPC
-- Prints the server's `UrlResponse`
+- Loads destination server/port from config  
+- Sends a `UrlRequest` over gRPC  
+- Prints the server's `UrlResponse`  
